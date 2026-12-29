@@ -1,3 +1,53 @@
+
+also instead of "start here" make it "rent here"
+Done! “Start Here” is now “Rent Here” throughout the website, including the sidebar, navigation buttons, and page title.
+
+C-LHOUETTE-rent-here-copy-paste.txt
+
+C-LHOUETTE-rent-here.html
+
+Everything else remains unchanged.
+
+
+C-LHOUETTE-rent-here-copy-paste.txt
+
+C-LHOUETTE-rent-here.html
+then make the "ai stylist" kind of Lhoue the Stylist! (you need help in choosing the best fit for you? then add like a star firework animation on this subhead)
+Awww, Lhoue the Stylist! is so much cuter and gives Clhouette its own personality.
+
+Lhoue the Stylist!
+Need help choosing the best fit for you?
+
+Hi, I'm Lhoue! What are you dressing for? Tell me your occasion, size, budget or style.
+I added an animated pink-and-white starburst that gently expands into little sparkles beside the subheading, and renamed the stylist throughout the website.
+
+C-LHOUETTE-Lhoue-copy-paste.txt
+
+C-LHOUETTE-Lhoue.html
+
+All existing stylist functionality is retained. The animation still needs to be previewed on your live website.
+
+
+C-LHOUETTE-Lhoue-copy-paste.txt
+
+C-LHOUETTE-Lhoue.html
+acutally keep it named "Lhou" (the stylist one)
+Done! It's now Lhou the Stylist! ✦ instead of Lhoue.
+
+The starburst animation and all previous changes are retained.
+
+C-LHOUETTE-Lhou-copy-paste.txt
+
+C-LHOUETTE-Lhou.html
+
+
+C-LHOUETTE-Lhou-copy-paste.txt
+
+C-LHOUETTE-Lhou.html
+
+
+
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -461,6 +511,603 @@ header.clh-site-header{position:sticky;top:0;display:grid;grid-template-columns:
   .clh-site-header .clh-social-link svg{width:19px;height:19px}
 }
 
+
+/* C-LHOUETTE — editorial navigation and independent page views */
+:root{--clh-wine:#653a4b;--clh-paper:#fcfaf8;--clh-rule:#dfd1d5}
+[hidden].clh-page{display:none!important}
+body{min-height:100vh;display:flex;flex-direction:column}
+#clhPages{flex:1;min-width:0}
+.clh-page:focus{outline:none}
+header.clh-site-header{grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);padding:16px 5%;gap:18px;background:rgba(255,253,251,.97)}
+.clh-header-brand{display:flex;align-items:center;gap:20px;min-width:0}
+.clh-header-brand .logo{text-decoration:none;white-space:nowrap;font-size:20px;color:var(--ink)}
+.clh-menu-trigger{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:44px;padding:10px 16px;border:1px solid var(--clh-wine);border-radius:5px;background:var(--clh-wine);color:white;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;white-space:nowrap;transition:background .2s,color .2s}
+.clh-menu-trigger:hover,.clh-menu-trigger[aria-expanded="true"]{background:#fff;color:var(--clh-wine)}
+.clh-menu-glyph{display:grid;gap:4px;width:16px}
+.clh-menu-glyph i{display:block;width:16px;height:1px;background:currentColor}
+.clh-menu-glyph i:last-child{width:10px}
+.clh-menu-trigger:focus-visible,.clh-drawer-close:focus-visible,.clh-route-link:focus-visible,.clh-action:focus-visible,.clh-crumb a:focus-visible,.clh-header-brand a:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+.clh-drawer-overlay{position:fixed;inset:0;z-index:40;background:rgba(31,21,25,.38);backdrop-filter:blur(3px);opacity:0;visibility:hidden;transition:opacity .3s ease,visibility .3s}
+.clh-drawer-overlay.is-open{opacity:1;visibility:visible}
+.clh-drawer{position:fixed;inset:0 auto 0 0;z-index:41;width:min(425px,92vw);background:var(--clh-paper);color:var(--clh-wine);box-shadow:10px 0 60px rgba(30,20,25,.18);transform:translateX(-105%);visibility:hidden;transition:transform .38s cubic-bezier(.22,.68,.2,1),visibility .38s;overflow-y:auto;overscroll-behavior:contain;display:flex;flex-direction:column;padding:32px 35px 25px}
+.clh-drawer.is-open{transform:translateX(0);visibility:visible}
+.clh-drawer-top{display:flex;justify-content:space-between;align-items:center;gap:10px;padding-bottom:28px;border-bottom:1px solid var(--clh-rule)}
+.clh-drawer-wordmark{font-size:17px;letter-spacing:.16em;font-weight:900;text-decoration:none;color:var(--ink)}
+.clh-drawer-close{min-width:44px;min-height:44px;border:1px solid var(--clh-rule);border-radius:50%;background:transparent;color:var(--clh-wine);font-size:25px;line-height:1}
+.clh-drawer-close:hover{background:#f1e2e7}
+.clh-drawer-nav{margin:28px 0 40px}
+.clh-route-link{display:flex;align-items:center;justify-content:space-between;gap:10px;text-decoration:none;padding:21px 2px;border-bottom:1px solid var(--clh-rule);color:#49313b;transition:color .2s,padding .2s;min-height:62px}
+.clh-route-link span:first-child{font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(25px,5vw,33px);font-weight:500;line-height:1.15;letter-spacing:-.025em}
+.clh-route-link span:last-child{font-size:19px;font-weight:400}
+.clh-route-link:hover,.clh-route-link[aria-current="page"]{color:var(--accent);padding-left:10px}
+.clh-route-link[aria-current="page"] span:first-child{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:1px}
+.clh-drawer-footer{margin-top:auto;border-top:1px solid var(--clh-rule);padding-top:18px;color:var(--muted);font-size:12px}
+.clh-drawer-footer a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;color:var(--clh-wine)}
+.clh-home .hero{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;min-height:580px}
+.clh-home .hero p:not(.eyebrow){color:#4b4145}
+.clh-home-actions{display:flex;align-items:center;flex-wrap:wrap;gap:12px;margin-top:25px}
+.clh-action{display:inline-flex;align-items:center;justify-content:center;gap:12px;padding:14px 23px;min-height:46px;border:1px solid var(--clh-wine);border-radius:5px;text-decoration:none;font-size:13px;font-weight:700;transition:background .2s,color .2s;color:var(--clh-wine);background:rgba(255,255,255,.72)}
+.clh-action.primary{background:var(--clh-wine);color:#fff}
+.clh-action:hover{background:#e8d3db;color:#49313b}
+.clh-content{max-width:1180px;margin:auto;padding:30px 5% 65px}
+.clh-crumb{display:flex;align-items:center;gap:9px;font-size:12px;color:#654f59;margin:0 0 20px}
+.clh-crumb a{text-decoration:none;border-bottom:1px solid #a78b97}
+.clh-guide-surface{background:rgba(255,253,251,.97);border:1px solid var(--line);border-radius:24px;padding:clamp(22px,4vw,44px);box-shadow:var(--shadow)}
+.clh-guide-surface h1{font:500 clamp(42px,5vw,62px)/1 'Cormorant Garamond',Georgia,serif;margin:0 0 16px;letter-spacing:-.035em}
+.clh-guide-surface .steps{grid-template-columns:repeat(2,minmax(0,1fr));gap:0;margin-top:30px;border-top:1px solid var(--clh-rule)}
+.clh-guide-surface .step{border:0;border-bottom:1px solid var(--clh-rule);border-radius:0;background:transparent;padding:24px 26px 24px 0}
+.clh-guide-surface .step:nth-child(even){padding-left:24px;border-left:1px solid var(--clh-rule)}
+.clh-guide-surface .step b{font:600 25px/1.15 'Cormorant Garamond',Georgia,serif;color:var(--clh-wine);margin-bottom:8px}
+.clh-guide-actions{margin-top:30px;display:flex;gap:12px;flex-wrap:wrap}
+#clhPolicyPage .rental-guide{padding:0;margin:0;max-width:none}
+#clhPolicyPage .rental-guide h3{color:#a62c3e}
+#clhStylistPage .ai-section{margin-top:0}
+#clhStartPage .wrap{padding:0;max-width:none}
+#clhStartPage .panel h2,#clhStylistPage .panel h2,#clhPolicyPage .rental-guide-inner>h2:first-of-type{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:clamp(32px,4vw,46px);letter-spacing:-.025em;color:#35232c}
+#clhStartPage #filterArea,#clhStartPage #sizeArea,#clhStartPage #fullCatalogArea{scroll-margin-top:100px}
+#clhStylistPage .ai-chat,#clhStylistPage .ai-info{min-width:0}
+#clhStylistPage .chat-input input{min-width:0}
+@media(max-width:850px){.clh-header-brand{gap:12px}.clh-header-brand .logo{font-size:17px}.clh-site-header .tag{font-size:11px}.clh-menu-trigger{padding:10px 12px}}
+@media(max-width:760px){
+ header.clh-site-header{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 12px;padding:12px 4%}
+ .clh-header-brand{grid-column:1;grid-row:1;gap:10px}
+ .clh-header-brand .logo{font-size:15px;letter-spacing:.10em}
+ .clh-menu-trigger{min-height:44px;padding:8px 9px;font-size:9px;gap:6px}
+ .clh-menu-glyph{width:13px}.clh-menu-glyph i{width:13px}.clh-menu-glyph i:last-child{width:9px}
+ .clh-site-header .clh-social-links{grid-column:2;grid-row:1;gap:7px}
+ .clh-site-header .clh-social-link{width:21px;height:24px}
+ .clh-site-header .clh-social-link svg{width:18px;height:18px}
+ .clh-site-header .tag{grid-column:1/-1;grid-row:2;justify-self:center;text-align:center;font-size:11px}
+ .clh-drawer{padding:25px 24px 20px}.clh-drawer-nav{margin-top:15px}
+ .clh-home .hero{min-height:530px;padding:65px 5%}
+ .clh-home .hero h1{font-size:clamp(43px,10vw,65px)}
+ .clh-home-actions,.clh-guide-actions{gap:9px}
+ .clh-action{padding:12px 16px}
+ .clh-content{padding:22px 4% 48px}
+ .clh-guide-surface .steps{grid-template-columns:1fr}
+ .clh-guide-surface .step,.clh-guide-surface .step:nth-child(even){border-left:0;padding:20px 0}
+ #clhStartPage .panel,#clhStylistPage .panel,#clhPolicyPage .rental-guide-inner{padding:19px}
+}
+@media(max-width:350px){.clh-header-brand .logo{font-size:13px;letter-spacing:.06em}.clh-site-header .clh-social-links{gap:4px}.clh-menu-trigger{padding:8px 7px}}
+@media(prefers-reduced-motion:reduce){.clh-drawer,.clh-drawer-overlay,.clh-route-link,.clh-menu-trigger,.clh-action{transition:none}html{scroll-behavior:auto}}
+
+
+/* C-LHOUETTE — soft original palette, tactile star menu, open typography */
+:root{
+  --clh-wine:#653a4b;
+  --clh-paper:#f6e9ee;
+  --clh-rule:rgba(111,64,82,.24);
+  --muted:#50434a;
+  --line:#cdb8c1;
+}
+
+/* The same hero.png / original background is retained behind every page. */
+header.clh-site-header{
+  background:rgba(246,233,239,.94);
+  border-bottom:1px solid rgba(111,64,82,.18);
+  backdrop-filter:blur(12px);
+  padding:10px 5%;
+}
+.clh-header-brand{gap:16px}
+.clh-header-brand .logo{color:#36262e}
+.clh-site-header .tag{color:#5d4650}
+
+/* An actual tactile pink star-shaped button, inspired by the sewing button.
+   It is made with CSS rather than an external image, so no extra file is needed. */
+button.clh-menu-trigger,
+button.clh-menu-trigger:hover,
+button.clh-menu-trigger[aria-expanded="true"]{
+  display:inline-flex;flex-direction:column;align-items:center;justify-content:center;
+  gap:2px;min-width:65px;min-height:64px;padding:2px 4px;
+  background:transparent;border:0;border-radius:12px;color:#653a4b;
+  font-size:10px;font-weight:800;letter-spacing:.13em;text-transform:uppercase;
+  flex-shrink:0;touch-action:manipulation;-webkit-tap-highlight-color:transparent;
+}
+.clh-star{
+  position:relative;width:56px;height:56px;display:block;isolation:isolate;
+  filter:drop-shadow(0 3px 2px #71364c45);
+  transition:transform .25s ease,filter .25s ease;
+}
+.clh-star::before{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(ellipse at 33% 20%,#fff0f4 0%,#f8c5d4 31%,#eda7bd 61%,#d886a2 100%);
+  box-shadow:inset 2px 3px 5px #fff6f6,inset -3px -4px 6px #ad5c7960;
+  clip-path:polygon(50% 2%,64% 32%,97% 38%,74% 62%,80% 96%,50% 80%,20% 96%,26% 62%,3% 38%,36% 32%);
+  clip-path:path("M 25 4 Q 28 -1 31 4 L 38 17 Q 39 19 42 19 L 53 21 Q 58 22 54 27 L 44 37 Q 42 39 43 42 L 45 51 Q 46 56 41 53 L 31 48 Q 28 46 25 48 L 15 53 Q 10 56 11 51 L 13 42 Q 14 39 12 37 L 2 27 Q -2 22 3 21 L 14 19 Q 17 19 18 17 Z");
+}
+.clh-star-holes{
+  position:absolute;left:50%;top:49%;transform:translate(-50%,-50%);
+  display:grid;grid-template-columns:repeat(2,5px);gap:5px;
+}
+.clh-star-holes i{
+  display:block;width:5px;height:5px;border-radius:50%;
+  background:#934b61;box-shadow:inset 0 1px 1px #5e2c3d,0 1px 1px #ffe1e8;
+}
+.clh-menu-trigger:hover .clh-star{transform:rotate(-9deg) translateY(-1px);filter:drop-shadow(0 5px 3px #71364c50)}
+.clh-menu-trigger:active .clh-star{transform:scale(.91);filter:drop-shadow(0 1px 1px #71364c45)}
+.clh-menu-trigger:focus-visible{outline:2px solid #8e4e67;outline-offset:3px}
+.clh-menu-word{line-height:1.2;display:block}
+
+/* A lightweight dusty-pink drawer; no white navigation cards. */
+.clh-drawer{
+  background:linear-gradient(145deg,#f9eaf0 0%,#f0dce5 62%,#f8f0ec 100%);
+  color:#533340;
+}
+.clh-drawer-overlay{background:rgba(56,34,43,.36)}
+.clh-drawer-top{border-bottom-color:var(--clh-rule)}
+.clh-drawer-close{background:transparent;border-color:var(--clh-rule)}
+.clh-route-link:hover,.clh-route-link[aria-current="page"]{color:#8b4962}
+.clh-drawer-wordmark{color:#392731}
+
+/* Keep the original pale background wash and make all editorial text
+   sit directly on it. Retain borders as subtle separators, not boxes. */
+.clh-content{padding-top:34px}
+.clh-guide-surface,
+#clhStartPage .panel,
+#clhStylistPage .panel,
+#clhPolicyPage .rental-guide-inner{
+  background:transparent;border:0;border-radius:0;box-shadow:none;
+  padding:0;
+}
+.clh-guide-surface .steps{margin-top:26px}
+.clh-guide-surface .step{background:transparent}
+#clhPolicyPage .policy-card{
+  background:transparent;border:0;border-bottom:1px solid var(--clh-rule);
+  border-radius:0;padding:18px 0;
+}
+#clhPolicyPage .policy-card h3{color:#a1233c;font-size:16px}
+#clhPolicyPage .policy-grid{gap:0;border-top:1px solid var(--clh-rule)}
+#clhPolicyPage .policy-faq{border-color:var(--clh-rule)}
+.clh-page .helper,.clh-page .meta,.clh-page .policy-card p,.clh-page .policy-faq p,
+.clh-page .note,.clh-page .tip,.clh-page .empty{color:#483a42}
+.clh-page .eyebrow{color:#79435b}
+.clh-page .catalog-entry{
+  background:transparent;border:0;border-top:1px solid var(--clh-rule);
+  border-radius:0;padding:24px 0;
+}
+.clh-page .card{background:transparent;border:1px solid var(--clh-rule);box-shadow:none}
+.clh-page .card .info{background:rgba(246,233,239,.22)}
+.clh-page .empty{background:transparent;border-color:var(--clh-rule)}
+.clh-page .ai-info{background:transparent;border:0;box-shadow:none;padding:10px 0 10px 10px}
+.clh-page .ai-chat{background:rgba(246,233,239,.38);border-color:var(--clh-rule)}
+.clh-page .bot{background:rgba(241,220,229,.68);color:#48313c;border-color:var(--clh-rule)}
+.clh-page .chat-input{background:transparent;border-color:var(--clh-rule)}
+.clh-page .tip{background:transparent;border:1px solid var(--clh-rule)}
+.clh-page .clh-table-scroll{background:rgba(246,233,239,.40);border-color:var(--clh-rule)}
+.clh-page .clh-policy-table th{background:#e9d1db}
+.clh-page .clh-policy-table tbody tr:nth-child(even){background:rgba(246,233,239,.48)}
+/* Inputs and clickable choices keep visible outlines and a light blush fill. */
+.clh-page .occasion-btn,.clh-page .size-btn:not(.active),
+.clh-page .reset,.clh-page .catalog-tools button,.clh-page input,
+.clh-page select,.clh-page .fit-finder,.clh-page .fit-method-toggle{
+  background:rgba(250,237,243,.72);border-color:var(--clh-rule);color:#392731;
+}
+.clh-page .occasion-btn.active{background:#eacbd8;border-color:#a06a82}
+.clh-page .size-btn.active,.clh-page .reserve,.clh-page .catalog-entry button,
+.clh-page .user{background:#744359;color:white}
+.clh-page .reserve:disabled{opacity:.55;cursor:not-allowed}
+.clh-action{background:transparent;border-radius:999px;color:#653a4b}
+.clh-action.primary{background:#744359;color:#fff}
+.clh-action:hover{background:#e8cbd8;color:#49313b}
+footer{color:#57434d}
+
+/* Global, sheet-controlled announcement always belongs above the header.
+   Its colors are still set by the announcement response when provided. */
+#clhAnnouncement{
+  flex:none;position:relative;width:100%;box-sizing:border-box;
+  min-height:34px;padding:8px 5%;font-size:13px;font-weight:600;
+  line-height:1.55;background:#ead9d7;color:#653a4b;
+}
+#clhAnnouncement.is-active{display:block}
+#clhAnnouncementText{display:block;white-space:pre-line;overflow-wrap:anywhere}
+
+@media(max-width:760px){
+  header.clh-site-header{padding:7px 4%;gap:5px 10px}
+  .clh-header-brand{gap:9px}
+  button.clh-menu-trigger,button.clh-menu-trigger:hover,button.clh-menu-trigger[aria-expanded="true"]{
+    min-width:52px;min-height:54px;padding:0 2px;gap:0;font-size:9px;
+  }
+  .clh-star{width:56px;height:56px;transform:scale(.80);margin:-5px -2px -4px}
+  .clh-menu-trigger:hover .clh-star{transform:scale(.80) rotate(-8deg)}
+  .clh-menu-trigger:active .clh-star{transform:scale(.73)}
+  .clh-content{padding:24px 5% 48px}
+  #clhStartPage .panel,#clhStylistPage .panel,#clhPolicyPage .rental-guide-inner{padding:0}
+  .clh-page .ai-info{padding:0}
+  #clhAnnouncement{font-size:12px;padding:7px 4%}
+}
+@media(prefers-reduced-motion:reduce){
+  .clh-star{transition:none}
+}
+
+
+/* C-LHOUETTE — warm boutique finishing details
+   Retains the existing hero.png, star menu, page router, and transparent text panels. */
+:root{
+  --clh-wine:#6b4053;
+  --clh-rule:rgba(105,66,80,.23);
+  --clh-body:#42353d;
+  --clh-soft:rgba(247,236,240,.66);
+}
+body{font-family:Inter,Arial,sans-serif;color:#2e252a}
+.clh-content{padding-top:38px;padding-bottom:76px}
+.clh-crumb{margin-bottom:27px;font-size:12px;letter-spacing:.015em}
+.clh-crumb a{border-bottom-color:transparent}
+.clh-crumb a:hover{border-bottom-color:var(--clh-wine)}
+.clh-page .helper{font-size:15px;line-height:1.7;max-width:72ch}
+.clh-page .eyebrow{letter-spacing:.13em;font-weight:750;color:#78435b;margin:0 0 10px}
+.clh-home .hero{min-height:clamp(530px,72vh,730px)}
+.clh-home .hero h1{line-height:.99;letter-spacing:-.045em;margin:12px 0 18px}
+.clh-home .hero p:not(.eyebrow){line-height:1.7;max-width:560px;font-size:17px}
+.clh-home-actions{margin-top:30px}
+.clh-action{min-height:48px;letter-spacing:.01em;padding:13px 23px}
+.clh-action.primary,.clh-page .catalog-entry button,.clh-page .reserve{background:#744359}
+.clh-action.primary:hover,.clh-page .catalog-entry button:hover,.clh-page .reserve:not(:disabled):hover{background:#5e3548;color:white}
+.clh-drawer{padding-top:29px}
+.clh-route-link{padding-top:22px;padding-bottom:22px}
+.clh-route-link span:first-child{font-size:clamp(25px,4vw,32px)}
+.clh-drawer-footer a:hover{color:#8c4d65;text-decoration:underline;text-underline-offset:4px}
+.clh-guide-surface h1,#clhPolicyPage .rental-guide-inner>h2:first-of-type,
+#clhStartPage .panel h2,#clhStylistPage .panel h2{line-height:1.1}
+.clh-guide-surface .step b{font-size:27px}
+.clh-guide-surface .step{padding-top:26px;padding-bottom:26px}
+.clh-guide-surface .step .helper{max-width:49ch;display:block}
+
+/* Rental terms: maroon titles, dark bold clauses, open readable typography. */
+#clhPolicyPage .policy-grid{margin:32px 0 40px}
+#clhPolicyPage .policy-card{padding:24px 0}
+#clhPolicyPage .policy-card h3{font-size:17px;font-weight:750;color:#a1233c;line-height:1.4;margin:0 0 10px}
+#clhPolicyPage .policy-card p,#clhPolicyPage .policy-faq p{font-size:15px;line-height:1.8;color:var(--clh-body);max-width:82ch}
+#clhPolicyPage .policy-card p strong,#clhPolicyPage .policy-faq p strong{font-weight:750;color:#30232a}
+#clhPolicyPage .policy-faq{padding:0}
+#clhPolicyPage .policy-faq summary,.clh-policy-details summary{
+  list-style:none;display:flex;align-items:center;justify-content:space-between;gap:16px;
+  font-size:14px;font-weight:750;line-height:1.5;min-height:48px;cursor:pointer;
+}
+#clhPolicyPage .policy-faq summary::-webkit-details-marker,.clh-policy-details summary::-webkit-details-marker{display:none}
+#clhPolicyPage .policy-faq summary::after,.clh-policy-details summary::after{
+  content:"+";font-size:21px;font-weight:400;color:#8b5269;flex:0 0 auto;
+}
+#clhPolicyPage .policy-faq[open] summary::after,.clh-policy-details[open] summary::after{content:"−"}
+#clhPolicyPage .policy-faq p{margin:0 0 18px}
+.clh-policy-details{margin-top:14px;padding-top:0}
+.clh-policy-details summary{color:#744359;justify-content:flex-start}
+.clh-policy-details summary::after{margin-left:auto}
+.clh-policy-details[open] summary{margin-bottom:10px}
+.clh-policy-table{font-size:13px}
+.clh-policy-table th,.clh-policy-table td{padding:12px 13px;line-height:1.55}
+.clh-policy-table[aria-label]{max-width:100%}
+.clh-table-scroll[aria-label="Damage Type table"] td:last-child{font-weight:700;color:#653a4b}
+.clh-table-scroll[aria-label="Destination City / Area table"] td:nth-child(4){font-weight:700;color:#653a4b}
+
+/* Shopping flow: clean selection states, consistent cards and aligned CTAs. */
+.clh-catalog-intro{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;column-gap:20px;row-gap:4px}
+.clh-catalog-intro .helper{margin:7px 0}
+.clh-inline-action{
+  border:0;background:transparent;color:#744359;cursor:pointer;
+  font-weight:750;padding:10px 0;min-height:44px;white-space:nowrap;
+  text-decoration:underline;text-underline-offset:4px;
+}
+.clh-inline-action:hover{color:#a1637d}
+.clh-page .occasion-grid{gap:14px;margin-top:20px}
+.clh-page .occasion-btn{border-radius:14px;min-height:125px;padding:18px 15px;transition:transform .18s ease,background .18s ease,border-color .18s ease}
+.clh-page .occasion-icon{margin-bottom:10px;font-size:23px}
+.clh-page .occasion-btn strong{font-size:15px}
+.clh-page .occasion-btn span{font-size:12px;line-height:1.55}
+.clh-page .occasion-btn:hover{background:#f2dce5;border-color:#aa7890;box-shadow:none}
+.clh-page .occasion-btn.active{background:#e8c8d6;border:1px solid #8c4e68}
+.clh-page .size-btn{min-height:44px}
+.clh-page .field label,.clh-page .fit-inputs label{font-size:13px;font-weight:700}
+.clh-page input,.clh-page select{min-height:44px;font-size:15px}
+.clh-page #fitMethodArea{margin-top:30px}
+.clh-page .fit-finder{margin-top:25px;border-radius:16px;box-shadow:none}
+.clh-page .results{margin-top:36px}
+.clh-page .grid{gap:22px}
+.clh-page .card{display:flex;flex-direction:column;min-width:0;border-radius:14px;overflow:hidden;transition:border-color .18s ease,transform .18s ease}
+.clh-page .card:hover{border-color:#ad7e91}
+.clh-page .photo{height:auto;aspect-ratio:4/5;min-height:225px;background:#eadfdf;isolation:isolate}
+.clh-page .photo img{object-fit:contain}
+.clh-page .card .info{display:flex;flex-direction:column;flex:1;background:transparent;padding:17px}
+.clh-page .card .name{font:600 27px/1.08 'Cormorant Garamond',Georgia,serif;color:#392731}
+.clh-page .card .meta{font-size:13px;line-height:1.6;margin-top:9px}
+.clh-page .card .price{font-size:16px;margin-top:auto;padding-top:9px;color:#613a4d}
+.clh-page .reserve{min-height:44px;border-radius:9px;font-size:13px}
+.clh-page .availability-badge{top:10px;right:10px;font-size:10px;box-shadow:none;border-radius:999px}
+.clh-page .catalog-entry{margin-top:36px;padding-top:28px}
+.clh-page .catalog-entry h2{font-size:clamp(28px,3vw,36px)!important}
+.clh-page .catalog-entry button{min-height:44px;border-radius:999px;font-size:13px}
+.clh-page .catalog-tools{gap:10px}
+.clh-page .catalog-tools button{min-height:44px}
+
+/* Useful prompt suggestions, while leaving the existing stylist logic unchanged. */
+.clh-page .ai-box{grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:34px;margin-top:24px}
+.clh-page .ai-chat{border-radius:16px;min-height:440px;overflow:hidden}
+.clh-page .chat-log{padding:20px}
+.clh-page .msg{font-size:14px;line-height:1.65}
+.clh-page .clh-stylist-prompts{display:flex;gap:7px;flex-wrap:wrap;padding:0 12px 10px}
+.clh-stylist-prompts button{min-height:34px;border:1px solid #b58da0;border-radius:999px;padding:6px 10px;background:transparent;color:#653a4b;font-size:12px}
+.clh-stylist-prompts button:hover{background:#e9d1dc}
+.clh-page .chat-input button{background:#744359}
+.clh-page .ai-info h3{font:600 27px/1.12 'Cormorant Garamond',Georgia,serif;color:#563747}
+.clh-page .ai-info ul{padding-left:21px}
+.clh-page .ai-info li{padding:3px 0}
+.clh-page .tip{line-height:1.7;border-radius:10px}
+.clh-page button:focus-visible,.clh-page a:focus-visible,.clh-page summary:focus-visible,
+.clh-page input:focus-visible,.clh-page select:focus-visible{outline:2px solid #8e4e67;outline-offset:3px}
+footer{border-top:1px solid var(--clh-rule);padding:28px 5%;font-size:12px;line-height:1.6}
+
+@media(max-width:850px){
+ .clh-page .ai-box{grid-template-columns:1fr;gap:25px}
+ .clh-page .grid{gap:16px}
+}
+@media(max-width:760px){
+ .clh-content{padding:24px 5% 52px}
+ .clh-crumb{margin-bottom:22px}
+ .clh-home .hero{min-height:530px;padding-top:64px;padding-bottom:64px}
+ .clh-home .hero p:not(.eyebrow){font-size:16px}
+ .clh-page .helper{font-size:14px}
+ .clh-home-actions{gap:9px}
+ .clh-action{padding:12px 17px;font-size:12px}
+ #clhPolicyPage .policy-card{padding:20px 0}
+ #clhPolicyPage .policy-card p,#clhPolicyPage .policy-faq p{font-size:14px;line-height:1.8}
+ .clh-page .occasion-btn{min-height:116px;padding:15px 13px}
+ .clh-page .grid{gap:16px}
+ .clh-page .card .name{font-size:25px}
+ .clh-page .chat-log{padding:14px}
+ .clh-page .ai-chat{min-height:400px}
+ .clh-page .results-head{align-items:flex-start;flex-wrap:wrap}
+}
+@media(max-width:390px){
+ .clh-page .catalog-tools input{min-width:0;width:100%;flex-basis:100%}
+ .clh-page .occasion-grid{gap:9px}
+}
+@media(prefers-reduced-motion:reduce){
+ .clh-page .card,.clh-page .occasion-btn,.clh-action{transition:none}
+}
+
+
+/* Visible policy dropdowns and animated signature star */
+#clhPolicyPage .clh-policy-details{border-top:0}
+#clhPolicyPage .clh-policy-details > summary{
+ display:flex;align-items:center;gap:12px;padding:12px 16px;min-height:52px;
+ background:#f2dce6;border:1px solid #d9a9bd;border-radius:12px;
+ color:#653a4b;font-weight:750;transition:background .2s,border-color .2s;
+}
+#clhPolicyPage .clh-policy-details > summary:hover{background:#ebcbd9;border-color:#b87995}
+#clhPolicyPage .clh-policy-details > summary::after,
+#clhPolicyPage .policy-faq > summary::after{
+ content:"";display:block;width:9px;height:9px;border-right:2px solid #744359;
+ border-bottom:2px solid #744359;transform:rotate(45deg);margin:0 4px 4px auto;
+ transition:transform .2s;flex:none;
+}
+#clhPolicyPage .clh-policy-details[open] > summary::after,
+#clhPolicyPage .policy-faq[open] > summary::after{content:"";transform:rotate(225deg);margin-bottom:-4px}
+.clh-view-label{font-size:11px;letter-spacing:.12em;font-weight:900;flex:none}
+.clh-view-hide,.clh-policy-details[open] > summary .clh-view-show{display:none}
+.clh-policy-details[open] > summary .clh-view-hide{display:inline}
+#clhPolicyPage summary:focus-visible{outline:2px solid #744359;outline-offset:3px}
+#clhPolicyPage .policy-faq > summary{padding:10px 12px;background:#f5e7ed88;border-radius:8px;margin:6px 0}
+.clh-menu-trigger{position:relative}
+.clh-menu-trigger .clh-star{--clh-star-scale:1}
+.clh-menu-trigger[aria-expanded="false"] .clh-star{
+ animation:clh-star-bounce 2.8s ease-in-out infinite,clh-star-glow 2.8s ease-in-out infinite;
+}
+.clh-menu-trigger[aria-expanded="false"]:hover .clh-star{
+ animation:clh-star-wiggle .65s ease-in-out infinite,clh-star-glow 1.4s ease-in-out infinite;
+}
+.clh-menu-trigger[aria-expanded="false"]:active .clh-star{animation:none;transform:scale(calc(var(--clh-star-scale) * .91))}
+.clh-menu-trigger[aria-expanded="false"] .clh-menu-word{color:#873d50;font-weight:900;letter-spacing:.14em}
+@keyframes clh-star-bounce{
+ 0%,43%,100%{transform:translateY(0) rotate(0) scale(var(--clh-star-scale))}
+ 10%{transform:translateY(-8px) rotate(-9deg) scale(var(--clh-star-scale))}
+ 20%{transform:translateY(0) rotate(5deg) scale(var(--clh-star-scale))}
+ 30%{transform:translateY(-5px) rotate(7deg) scale(var(--clh-star-scale))}
+}
+@keyframes clh-star-glow{
+ 0%,100%{filter:drop-shadow(0 3px 3px #a34e7655) drop-shadow(0 0 7px #ffffff)}
+ 50%{filter:drop-shadow(0 3px 3px #a34e7666) drop-shadow(0 0 15px #ffffff) drop-shadow(0 0 6px #ffffff)}
+}
+@keyframes clh-star-wiggle{
+ 0%,100%{transform:translateY(-2px) rotate(-9deg) scale(var(--clh-star-scale))}
+ 50%{transform:translateY(-5px) rotate(9deg) scale(var(--clh-star-scale))}
+}
+@media(max-width:560px){.clh-menu-trigger .clh-star{--clh-star-scale:.80} #clhPolicyPage .clh-policy-details > summary{padding:11px 12px;gap:9px}}
+@media(prefers-reduced-motion:reduce){
+ .clh-menu-trigger[aria-expanded="false"] .clh-star,.clh-menu-trigger[aria-expanded="false"]:hover .clh-star{animation:none;transform:scale(var(--clh-star-scale));filter:drop-shadow(0 0 6px #ffffff)}
+ #clhPolicyPage summary,#clhPolicyPage summary::after{transition:none!important}
+}
+
+
+/* Final boutique accents: white halo, drawer edge, selective highlights. */
+.clh-menu-trigger[aria-expanded="false"]::before{content:"";position:absolute;top:0;left:50%;width:56px;height:56px;transform:translateX(-50%);background:radial-gradient(circle,#fff 0%,#ffffffd9 35%,#ffffff00 72%);pointer-events:none;animation:clh-white-halo 2.8s ease-in-out infinite}
+.clh-menu-trigger .clh-star,.clh-menu-word{position:relative}
+@keyframes clh-white-halo{0%,100%{opacity:.65}50%{opacity:1;transform:translateX(-50%) scale(1.35)}}
+.clh-menu-peek{position:fixed;left:0;top:42%;z-index:30;width:23px;height:88px;padding:0;border:1px solid #d9a9bd;border-left:0;border-radius:0 13px 13px 0;background:linear-gradient(90deg,#e8c8d6,#f8e9ef);color:#744359;box-shadow:3px 2px 12px #74435924;display:grid;place-items:center;transition:width .2s;font-size:27px}
+.clh-menu-peek:hover,.clh-menu-peek:focus-visible{width:32px;background:#f5dce7}
+.clh-menu-peek[hidden]{display:none!important}
+.clh-eye{width:23px;height:23px;flex:none;display:inline-flex;color:#744359}
+.clh-eye svg{width:100%;height:100%}.clh-eye-slash{display:none}.clh-policy-details[open] .clh-eye-slash{display:block}
+#clhPolicyPage .policy-grid{gap:12px;border-top:0}
+#clhPolicyPage .policy-card{background:rgba(255,255,255,.94);border:1px solid #eadde2;border-left:3px solid #c58da3;border-radius:12px;padding:20px 22px;box-shadow:0 4px 16px #7443590b}
+#clhPolicyPage .clh-policy-details[open]{background:rgba(255,255,255,.94);padding:12px;border:1px solid #eadde2;border-radius:12px}
+#clhPolicyPage .policy-faq[open] p{background:rgba(255,255,255,.94);padding:14px 16px;border-radius:10px;margin-bottom:10px}
+#rentalSummary{background:#fff;border:1px solid #eadde2;border-radius:12px;padding:14px;color:#42353d}
+@media(max-width:560px){.clh-menu-peek{width:16px;height:70px;font-size:22px}.clh-menu-peek:hover,.clh-menu-peek:focus-visible{width:20px}#clhPolicyPage .policy-card{padding:16px}}
+@media(prefers-reduced-motion:reduce){.clh-menu-trigger[aria-expanded="false"]::before{animation:none}.clh-menu-peek{transition:none}}
+
+
+/* Exclusive catalog mode switch */
+#clhFilteredCatalog[hidden],#fullCatalogArea[hidden]{display:none!important}
+.clh-catalog-switch{display:flex;gap:5px;padding:5px;background:rgba(255,255,255,.8);border:1px solid #e4cbd6;border-radius:999px;margin:16px 0 28px;max-width:520px}
+.clh-catalog-switch button{flex:1;min-width:0;min-height:46px;border:0;border-radius:999px;background:transparent;color:#653a4b;font-size:14px;font-weight:700;padding:10px 12px;transition:background .2s,color .2s}
+.clh-catalog-switch button[aria-pressed="true"]{background:#744359;color:white;box-shadow:0 3px 9px #74435925}
+.clh-catalog-switch button:focus-visible{outline:2px solid #744359;outline-offset:3px}
+#clhStartPage #fullCatalogArea{margin-top:0;padding-top:0;border-top:0}
+
+/* Editorial finish — C-LHOUETTE */
+:root{--clh-ink:#31272b;--clh-quiet:#6b5961;--clh-line:rgba(115,76,92,.24);--clh-surface:rgba(255,252,252,.83)}
+body{color:var(--clh-ink);-webkit-font-smoothing:antialiased}
+.clh-content{max-width:1240px;padding:clamp(30px,4vw,54px) 5% 76px}
+.clh-crumb{font-size:12px;gap:9px;color:#715b65;margin:0 0 24px}
+.clh-crumb [aria-current]{color:#49343f}
+.clh-home .hero{min-height:clamp(520px,76vh,760px);padding-left:max(5%,calc((100vw - 1120px)/2));padding-right:5%}
+.clh-home .hero h1{font-size:clamp(55px,8.4vw,108px);font-weight:500;line-height:.94;letter-spacing:-.047em;color:#2e2229;margin:16px 0 18px}
+.clh-home .hero p:not(.eyebrow){font-size:clamp(15px,1.4vw,18px);max-width:440px;line-height:1.65;margin:0;color:#5b4751}
+.clh-home .hero .eyebrow{font-weight:700;letter-spacing:.14em}
+header.clh-site-header{background:rgba(247,235,240,.96);border-color:var(--clh-line)}
+.clh-drawer{background:linear-gradient(145deg,#faf0f3,#f0dce5);box-shadow:8px 0 38px #492b3b23}
+.clh-route-link{padding:20px 0;min-height:64px;border-color:var(--clh-line)}
+.clh-route-link span:first-child{font-size:clamp(26px,4vw,34px);font-weight:500;line-height:1.1}
+.clh-route-link span:last-child{font-size:16px;opacity:.7}
+.clh-route-link:hover,.clh-route-link[aria-current="page"]{padding-left:7px}
+.clh-drawer-top{padding-bottom:23px}
+.clh-drawer-footer a{font-size:13px}
+.clh-page h1,.clh-page h2{margin-top:0}
+.clh-page #clhFilteredCatalog h2:first-child,.clh-page #fullCatalogArea h2:first-child,
+#clhStylistPage .panel h2,#clhPolicyPage .rental-guide-inner>h2:first-of-type,.clh-guide-surface h1{
+ font-size:clamp(37px,4.6vw,59px);line-height:1.05;letter-spacing:-.035em;font-weight:500
+}
+.clh-page .helper{font-size:14px;line-height:1.65;color:var(--clh-quiet)}
+.clh-guide-surface .steps{grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:30px;border-top:1px solid var(--clh-line)}
+.clh-guide-surface .step,.clh-guide-surface .step:nth-child(even){display:flex;gap:14px;align-items:flex-start;padding:25px 22px 25px 0;border-left:0;border-bottom:1px solid var(--clh-line)}
+.clh-step-number{font:500 26px/1 'Cormorant Garamond',Georgia,serif;color:#99667d;min-width:32px}
+.clh-guide-surface .step b{font-size:26px;line-height:1.1;color:#4b303e}
+.clh-guide-surface .step .helper{font-size:14px;line-height:1.6}
+.clh-guide-actions{margin-top:28px}
+.clh-action,.clh-page .reserve,.clh-page .chat-input button{font-weight:650;letter-spacing:.01em}
+.clh-action{min-height:46px;padding:12px 21px;border-radius:999px}
+#clhPolicyPage .policy-grid{gap:14px;margin:25px 0 38px}
+#clhPolicyPage .policy-card{border-bottom:1px solid var(--clh-line);padding:22px 0}
+#clhPolicyPage .policy-card{padding:20px 22px;border:1px solid #e3d4db;border-left:3px solid #b9879d;border-radius:9px;background:var(--clh-surface);box-shadow:none}
+#clhPolicyPage .policy-card h3{font-size:16px;font-weight:750;color:#a1233c}
+#clhPolicyPage .policy-card p,#clhPolicyPage .policy-faq p{font-size:15px;line-height:1.75}
+#clhPolicyPage .clh-policy-details>summary{background:#ecd6e0;border:1px solid #d6b4c4;border-radius:8px;box-shadow:none;padding:12px 14px}
+#clhPolicyPage .policy-faq>summary{border-radius:7px;background:rgba(250,240,243,.55)}
+#clhPolicyPage .clh-policy-details[open],#clhPolicyPage .policy-faq[open] p{background:var(--clh-surface);box-shadow:none;border-radius:9px}
+#clhStartPage .clh-catalog-switch{margin:0 0 33px;max-width:480px;background:rgba(255,252,252,.76);border-color:#d8bdca;box-shadow:none}
+.clh-catalog-switch button[aria-pressed="true"]{box-shadow:none}
+.clh-catalog-intro .helper{margin:4px 0}
+.clh-page .occasion-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:11px;margin:16px 0 24px}
+.clh-page .occasion-btn{min-height:58px;border-radius:8px;text-align:center;padding:14px 12px;background:rgba(255,252,252,.47);border-color:#d3b7c5;box-shadow:none}
+.clh-page .occasion-btn strong{font-size:14px;font-weight:650}
+.clh-page .occasion-btn{min-height:86px}
+.clh-page .occasion-btn span{font-size:11.5px;line-height:1.45;margin-top:6px;color:#705663;font-weight:400}
+.clh-page .occasion-btn.active span{color:#f8eaf0}
+.clh-page .occasion-btn:hover{transform:none;background:#f3dfe7}
+.clh-page .occasion-btn.active{background:#744359;color:#fff;border-color:#744359}
+.clh-page #fitMethodArea{margin-top:28px}
+#clhStartPage #fitMethodArea h2,#clhStartPage .clh-subheading{font:500 28px/1.1 'Cormorant Garamond',Georgia,serif!important}
+.clh-page .fit-method-toggle{max-width:480px}
+.clh-page .fit-finder{background:rgba(255,252,252,.45);border-radius:10px;border-color:#d8bdca}
+.clh-page .field label,.clh-page .fit-inputs label,.form-row label{font-size:13px;font-weight:650}
+.clh-page input,.clh-page select{border-radius:8px;background:rgba(255,252,252,.78)}
+.clh-page .catalog-tools{margin-top:20px}
+.clh-page .catalog-tools input{max-width:100%;min-width:0}
+.clh-page #fullCatalogCount,.clh-page #selectionText{font-size:13px;margin:8px 0 18px}
+.clh-page .grid{gap:clamp(15px,2.2vw,28px)}
+.clh-page .card{border:1px solid #ddcbd4;border-radius:9px;background:rgba(255,252,252,.32);box-shadow:none}
+.clh-page .card .photo{background:#e9dbdf;aspect-ratio:4/5;border-bottom:1px solid #ddcbd4}
+.clh-page .photo img{object-fit:contain}
+.clh-page .card .info{padding:17px 16px 16px;background:transparent}
+.clh-page .card .name{font-size:clamp(24px,2.5vw,30px)}
+.clh-page .card .meta{font-size:13px;color:#66535c;line-height:1.55;margin:8px 0 12px}
+.clh-page .card .price{font-size:15px;font-weight:750;color:#533547}
+.clh-page .availability-badge{font-size:10px;letter-spacing:.01em;padding:7px 10px;border-radius:5px}
+.clh-page .reserve{border-radius:7px;min-height:45px}
+.clh-page .ai-box{grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:34px;margin-top:26px}
+.clh-page .ai-chat{border-radius:10px;border-color:#d8bdca;background:rgba(255,252,252,.45)}
+.clh-page .bot{background:rgba(255,252,252,.85);border-color:#e1d1da}
+.clh-page .msg{border-radius:10px}
+.clh-page .ai-info{padding:15px 0 0 3px}
+.clh-page .ai-info .clh-action{margin-top:8px}
+.clh-page .ai-info h3{font-size:30px;font-weight:500}
+.clh-page .clh-stylist-prompts button{font-size:12px;min-height:38px}
+.modal .box{border-radius:14px}
+.modal #rentalSummary{background:#fffdfc;border-color:#ddcbd4}
+.modal .submit{background:#744359;border-radius:8px}
+footer{padding:24px 5%;color:#6b5961;border-top:1px solid var(--clh-line)}
+/* Subtle page entrance, without obscuring content or changing layout. */
+.clh-page:not([hidden]){animation:clh-editorial-in .24s ease-out both}
+@keyframes clh-editorial-in{from{opacity:.72;transform:translateY(3px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:900px){.clh-guide-surface .steps{grid-template-columns:repeat(2,minmax(0,1fr))}.clh-page .ai-box{grid-template-columns:1fr;gap:20px}}
+@media(max-width:760px){
+ .clh-content{padding:25px 5% 52px}.clh-home .hero h1{font-size:clamp(49px,11vw,76px)}
+ .clh-home .hero{min-height:530px;padding:58px 6%}.clh-crumb{margin-bottom:18px}
+ #clhStartPage .clh-catalog-switch{margin-bottom:25px}
+ .clh-page .occasion-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+ .clh-guide-surface .step,.clh-guide-surface .step:nth-child(even){padding:20px 12px 20px 0;gap:8px}
+ .clh-step-number{min-width:26px;font-size:23px}
+ .clh-guide-surface .step b{font-size:23px}
+ #clhPolicyPage .policy-card{padding:17px 16px}
+ #clhPolicyPage .policy-card p,#clhPolicyPage .policy-faq p{font-size:14px}
+ .clh-page .ai-info{padding:4px 0 0}
+}
+@media(max-width:480px){.clh-guide-surface .steps{grid-template-columns:1fr}.clh-page .grid{grid-template-columns:1fr}.clh-page .occasion-btn{min-height:76px}}
+@media(prefers-reduced-motion:reduce){.clh-page:not([hidden]){animation:none}}
+
+
+/* Compact active menu marker — only the selected label is filled. */
+#clhMenuDrawer .clh-route-link[aria-current="page"],
+#clhMenuDrawer .clh-route-link[aria-current="page"]:hover{
+  color:#744359;
+  background:transparent;
+  border-bottom-color:var(--clh-line);
+  border-radius:0;
+  padding:15px 0;
+}
+#clhMenuDrawer .clh-route-link[aria-current="page"] span:first-child{
+  display:inline-block;
+  min-width:0;
+  color:#fff;
+  background:#744359;
+  padding:5px 9px;
+  border-radius:6px;
+  text-decoration:none;
+}
+#clhMenuDrawer .clh-route-link[aria-current="page"] span:last-child{
+  color:#744359;opacity:.9;
+}
+/* Keep expanded policy details inside the same white card. */
+#clhPolicyPage .policy-card .clh-policy-details[open]{
+  background:transparent;
+  border:0;
+  padding:0;
+}
+
+/* Lhou's signature starburst, kept small and purely decorative. */
+#clhStylistPage .clh-lhoue-subhead{display:flex;align-items:center;gap:10px;flex-wrap:wrap;line-height:1.6}
+.clh-lhoue-spark{display:inline-grid;place-items:center;position:relative;width:35px;height:31px;flex:0 0 35px;isolation:isolate}
+.clh-spark-center{font-size:23px;color:#b57492;text-shadow:0 0 6px #fff,0 0 10px #fff;animation:clh-lhoue-star 3.2s ease-in-out infinite}
+.clh-spark-particle{position:absolute;left:50%;top:50%;font-size:11px;line-height:1;color:#b57492;text-shadow:0 0 5px #fff;opacity:0;animation:clh-lhoue-burst 3.2s ease-out infinite;pointer-events:none}
+.clh-spark-particle:nth-child(2){--sx:19px;--sy:-15px;--sr:12deg}
+.clh-spark-particle:nth-child(3){--sx:25px;--sy:1px;--sr:35deg}
+.clh-spark-particle:nth-child(4){--sx:14px;--sy:16px;--sr:55deg}
+.clh-spark-particle:nth-child(5){--sx:-17px;--sy:14px;--sr:-20deg}
+.clh-spark-particle:nth-child(6){--sx:-24px;--sy:-3px;--sr:-35deg}
+.clh-spark-particle:nth-child(7){--sx:-12px;--sy:-18px;--sr:-50deg}
+@keyframes clh-lhoue-star{0%,48%,100%{transform:scale(1) rotate(0)}12%{transform:scale(1.18) rotate(12deg)}24%{transform:scale(.96) rotate(-8deg)}}
+@keyframes clh-lhoue-burst{0%,4%{opacity:0;transform:translate(-50%,-50%) scale(.25)}12%{opacity:.9}33%{opacity:0;transform:translate(calc(-50% + var(--sx)),calc(-50% + var(--sy))) rotate(var(--sr)) scale(.8)}34%,100%{opacity:0}}
+@media(prefers-reduced-motion:reduce){.clh-spark-center{animation:none}.clh-spark-particle{animation:none;display:none}}
+
 </style>
 </head>
 <body>
@@ -484,69 +1131,120 @@ header.clh-site-header{position:sticky;top:0;display:grid;grid-template-columns:
 <div id="clhAnnouncement" role="status" aria-live="polite"><span id="clhAnnouncementText"></span></div>
 
 <header class="clh-site-header">
-  <div class="logo">C-LHOUETTE</div>
+  <div class="clh-header-brand">
+    <button type="button" class="clh-menu-trigger" id="clhMenuToggle" aria-label="Open navigation menu" aria-controls="clhMenuDrawer" aria-expanded="false"><span class="clh-star" aria-hidden="true"><span class="clh-star-holes"><i></i><i></i><i></i><i></i></span></span><span class="clh-menu-word">Menu</span></button>
+    <a class="logo" href="#home" aria-label="C-LHOUETTE home">C-LHOUETTE</a>
+  </div>
   <nav class="clh-social-links" id="clhHeaderSocial" aria-label="C-LHOUETTE social media"></nav>
   <div class="tag">occasion wear, without the commitment.</div>
 </header>
+<button type="button" id="clhMenuPeek" class="clh-menu-peek" aria-label="Open navigation menu" aria-controls="clhMenuDrawer" aria-expanded="false"><span aria-hidden="true">›</span></button>
+<div class="clh-drawer-overlay" id="clhMenuShade" aria-hidden="true"></div>
+<aside class="clh-drawer" id="clhMenuDrawer" role="dialog" aria-modal="true" aria-label="Main navigation" inert>
+  <div class="clh-drawer-top">
+    <a class="clh-drawer-wordmark" href="#home">C-LHOUETTE</a>
+    <button type="button" class="clh-drawer-close" id="clhMenuClose" aria-label="Close navigation menu">×</button>
+  </div>
+  <nav class="clh-drawer-nav" aria-label="Main menu">
+    <a class="clh-route-link" href="#how-it-works"><span>How It Works</span><span aria-hidden="true">↗</span></a>
+    <a class="clh-route-link" href="#policies"><span>Please Read Carefully</span><span aria-hidden="true">↗</span></a>
+    <a class="clh-route-link" href="#start-here"><span>Rent Here</span><span aria-hidden="true">↗</span></a>
+    <a class="clh-route-link" href="#ai-stylist"><span>Lhou the Stylist!</span><span aria-hidden="true">↗</span></a>
+  </nav>
+  <div class="clh-drawer-footer"><a href="#home">← Back to home</a></div>
+</aside>
 
+<div id="clhPages">
+
+<div class="clh-page clh-home" id="clhHomePage" data-page="home" tabindex="-1">
 <section class="hero">
   <p class="eyebrow">OCCASION WEAR RENTAL</p>
   <h1>Find the look.<br>Rent the moment.</h1>
-  <p>Browse occasion outfits by event, size, style, budget, and date. Get a quick stylist recommendation before you reserve.</p>
-  <div class="steps">
-    <div class="step"><b>01 — Choose occasion</b><span class="helper">Birthday, graduation, wedding, dinner, or casual night.</span></div>
-    <div class="step"><b>02 — Choose size</b><span class="helper">Only dresses available in your selected size will appear.</span></div>
-    <div class="step"><b>03 — Find your look</b><span class="helper">Use the filters or ask our C-LHOUETTE Stylist.</span></div>
+  <p>Occasionwear for the moments worth dressing up for.</p>
+</section>
+</div>
+
+<section class="clh-page clh-content" id="clhGuidePage" data-page="how-it-works" tabindex="-1" hidden>
+<nav class="clh-crumb" aria-label="Breadcrumb"><a href="#home">Home</a><span aria-hidden="true">/</span><span aria-current="page">How It Works</span></nav>
+  <div class="clh-guide-surface">
+    <h1>How It Works</h1>
+    
+    <div class="steps">
+    <div class="step"><span class="clh-step-number" aria-hidden="true">01</span><div><b>Choose your occasion</b><span class="helper">Select your event.</span></div></div>
+    <div class="step"><span class="clh-step-number" aria-hidden="true">02</span><div><b>Find your fit</b><span class="helper">Choose your size or enter your measurements.</span></div></div>
+    <div class="step"><span class="clh-step-number" aria-hidden="true">03</span><div><b>Choose a dress</b><span class="helper">Browse the collection or ask the stylist.</span></div></div>
+    <div class="step"><span class="clh-step-number" aria-hidden="true">04</span><div><b>Check availability</b><span class="helper">Select your dates and send a reservation inquiry.</span></div></div>
+    <div class="step"><span class="clh-step-number" aria-hidden="true">05</span><div><b>Confirm your rental</b><span class="helper">Check your email for approval, payment instructions, ID and deposit requirements.</span></div></div>
+    <div class="step"><span class="clh-step-number" aria-hidden="true">06</span><div><b>Wear &amp; return</b><span class="helper">Return the dress on time and in good condition. Your deposit is reviewed after inspection.</span></div></div>
+  </div>
+    <div class="clh-guide-actions">
+      <a class="clh-action primary" href="#policies">Read Rental Policies <span aria-hidden="true">→</span></a>
+      <a class="clh-action" href="#start-here">Rent Here</a>
+    </div>
   </div>
 </section>
+<section class="clh-page clh-content" id="clhPolicyPage" data-page="policies" tabindex="-1" hidden>
+<nav class="clh-crumb" aria-label="Breadcrumb"><a href="#home">Home</a><span aria-hidden="true">/</span><span aria-current="page">Please Read Carefully</span></nav>
+
 
 <!-- =========================================
      C-LHOUETTE POLICY & FAQ — EASY EDIT AREA
      ========================================= -->
 <section class="rental-guide" id="rentalPolicy">
  <div class="rental-guide-inner">
-  <p class="eyebrow">PLEASE READ BEFORE RENTING</p>
+  <p class="eyebrow">PLEASE READ CAREFULLY</p>
   <h2>Before You Rent</h2>
-  <p class="helper">A few things to know before reserving your C-LHOUETTE look.</p>
+  
   <div class="policy-grid">
-   <div class="policy-card"><h3>Valid ID Required</h3><p>A valid government-issued ID is required privately after reservation approval and before dress release.</p></div>
-   <div class="policy-card"><h3>₱1,000 Security Deposit</h3><p>A refundable ₱1,000 security deposit is required before dress release. The dress is inspected within 24 hours of its return, and the remaining deposit is refunded after inspection, less applicable damage or late-return charges.</p></div>
-   <div class="policy-card"><h3>Late Returns</h3><p>An additional ₱200 is charged for each day past the agreed return date.</p></div>
-   <div class="policy-card"><h3>Dress Care &amp; Damages</h3><p>Return dresses in good condition. Alterations are not allowed. Please check dress measurements carefully. The following fees may apply based on the dress's condition after return.</p>
-    <details class="clh-policy-details"><summary>View damage fees and penalties</summary>
-     <p class="clh-table-note">Fees depend on the actual damage and required cleaning or repair. Irreversible damage and lost garments may be charged at their stated value.</p>
+   <div class="policy-card"><h3>Valid ID Required</h3><p>A <strong>valid government-issued ID</strong> is required privately <strong>after reservation approval and before dress release.</strong></p></div>
+   <div class="policy-card"><h3>₱1,000 Security Deposit</h3><p>A <strong>refundable ₱1,000 security deposit</strong> is required <strong>before dress release.</strong> The dress is inspected <strong>within 24 hours of its return,</strong> and the remaining deposit is refunded after inspection, <strong>less applicable damage or late-return charges.</strong></p></div>
+   <div class="policy-card"><h3>Late Returns</h3><p>An additional <strong>₱200 is charged for each day</strong> past the agreed return date.</p></div>
+   <div class="policy-card"><h3>Dress Care &amp; Damages</h3><p>Return dresses <strong>in good condition.</strong> <strong>Alterations are not allowed.</strong> Please check dress measurements carefully. The following fees may apply based on the dress's condition after return.</p>
+    <details class="clh-policy-details"><summary><span class="clh-eye" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/><path class="clh-eye-slash" d="M3 3l18 18"/></svg></span><span>Damage fees and penalties</span></summary>
+     <p class="clh-table-note">Fees depend on the actual damage and required cleaning or repair. <strong>Irreversible damage and lost garments may be charged at their stated value.</strong></p>
      <div class="clh-table-scroll" tabindex="0" role="region" aria-label="Damage Type table"><table class="clh-policy-table"><thead><tr><th scope="col">Damage Type</th><th scope="col">Description</th><th scope="col">Fee Structure / Standard Penalty</th></tr></thead><tbody><tr><td>Minor Stains</td><td>Light makeup, food/beverage splashes, sweat marks, or dirt removed with standard dry cleaning</td><td>₱50–₱100 (or covered by standard cleaning fee)</td></tr><tr><td>Major / Stubborn Stains</td><td>Red wine, permanent ink, oil/grease, or severe mud requiring special spot treatment</td><td>₱150–₱300</td></tr><tr><td>Minor Seam / Stitch Repairs</td><td>Loose threads, slight seam popping, detached hook-and-eye, or loose buttons/zippers</td><td>₱50–₱150</td></tr><tr><td>Major Fabric Tears / Snags</td><td>Ripped lining, broken zipper replacement, or medium snags that can still be tailored</td><td>₱150–₱300</td></tr><tr><td>Irreversible Damage</td><td>Burn marks, large tears, melted synthetic fabric, or unremovable dye bleeding</td><td>Full replacement value (₱2,000–₱4,000)</td></tr><tr><td>Late Return Penalty</td><td>Failure to return by the agreed return date</td><td>₱200 per day</td></tr><tr><td>Lost / Non-Return</td><td>Total loss or missing garment</td><td>Full garment value + lost rental revenue</td></tr></tbody></table></div>
     </details>
    </div>
-   <div class="policy-card"><h3>Payment &amp; Shipping</h3><p>After submitting a reservation inquiry, you will receive an email with your inquiry details, payment instructions, and available payment options. Please check your inbox or Spam/Junk folder. Customers are responsible for delivery and return shipping fees, paid directly to the courier. Actual shipping costs may be higher or lower than the estimated rates shown below.</p>
-    <details class="clh-policy-details"><summary>View estimated motorcycle shipping fees by area</summary>
-     <p class="clh-table-note"><strong>Important:</strong> These are estimates only, not guaranteed courier quotes. Actual shipping fees and travel times may be <strong>higher or lower</strong> depending on the exact pickup/drop-off address, traffic, demand, weather, and courier rates. Rates shown are estimated for one trip; delivery and return may be charged separately.</p>
+   <div class="policy-card"><h3>Payment &amp; Shipping</h3><p>After submitting a reservation inquiry, you will receive an email with your inquiry details, <strong>payment instructions, and available payment options.</strong> Please check your <strong>inbox or Spam/Junk folder.</strong> <strong>Customers are responsible for delivery and return shipping fees,</strong> paid directly to the courier. Actual shipping costs may be <strong>higher or lower than the estimated rates</strong> shown below.</p>
+    <details class="clh-policy-details"><summary><span class="clh-eye" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/><path class="clh-eye-slash" d="M3 3l18 18"/></svg></span><span>Estimated motorcycle shipping fees by area</span></summary>
+     <p class="clh-table-note"><strong>Important:</strong> These are estimates only, not guaranteed courier quotes. Actual shipping fees and travel times may be <strong>higher or lower</strong> depending on the exact pickup/drop-off address, traffic, demand, weather, and courier rates. Rates shown are estimated for <strong>one trip;</strong> <strong>delivery and return may be charged separately.</strong></p>
      <div class="clh-table-scroll" tabindex="0" role="region" aria-label="Destination City / Area table"><table class="clh-policy-table"><thead><tr><th scope="col">Destination City / Area</th><th scope="col">Specific Key Districts</th><th scope="col">Distance</th><th scope="col">Motorcycle Rate</th><th scope="col">Est. Time</th></tr></thead><tbody><tr><td>Caloocan</td><td>Monumento, Sangandaan, Bagong Barrio, Camarin, Deparo</td><td>3–10 km</td><td>₱60–₱110</td><td>20–35 mins</td></tr><tr><td>Malabon</td><td>Potrero, Dampalit, Tonsuya, Acacia, Longos</td><td>3–8 km</td><td>₱60–₱95</td><td>15–30 mins</td></tr><tr><td>Navotas</td><td>San Jose, Tangos, Bagumbayan, North Bay Boulevard</td><td>5–12 km</td><td>₱70–₱120</td><td>25–40 mins</td></tr><tr><td>Quezon City (North/West)</td><td>Novaliches, Fairview, Project 8, Balintawak, Cubao, Diliman</td><td>5–15 km</td><td>₱80–₱160</td><td>25–50 mins</td></tr><tr><td>Manila</td><td>Sampaloc, Binondo, Sta. Cruz, Quiapo, Ermita, Malate, Tondo</td><td>12–18 km</td><td>₱150–₱200</td><td>45–65 mins</td></tr><tr><td>San Juan</td><td>Greenhills, Addition Hills, Little Baguio</td><td>14–18 km</td><td>₱160–₱210</td><td>45–60 mins</td></tr><tr><td>Mandaluyong</td><td>Highway Hills, Wack-Wack, Plainview, Boni Avenue</td><td>16–20 km</td><td>₱170–₱220</td><td>50–70 mins</td></tr><tr><td>Pasig</td><td>Ortigas Center, Kapitolyo, Rosario, Maybunga</td><td>18–22 km</td><td>₱180–₱230</td><td>50–75 mins</td></tr><tr><td>Quezon City (South/East)</td><td>Libis / Eastwood, New Manila, Galas, Roxas District</td><td>14–20 km</td><td>₱150–₱210</td><td>40–65 mins</td></tr><tr><td>Marikina</td><td>Barangka, Concepcion, Industrial Valley, Shoe Avenue</td><td>18–24 km</td><td>₱180–₱240</td><td>55–80 mins</td></tr><tr><td>Makati</td><td>Poblacion, Legazpi Village, Salcedo Village, Magallanes</td><td>22–28 km</td><td>₱230–₱300</td><td>60–90 mins</td></tr><tr><td>Taguig</td><td>Bonifacio Global City (BGC), McKinley Hill, Bicutan</td><td>24–32 km</td><td>₱250–₱330</td><td>65–100 mins</td></tr><tr><td>Pasay</td><td>Roxas Boulevard, MOA Complex, Newport / Airport Area</td><td>22–28 km</td><td>₱230–₱310</td><td>60–90 mins</td></tr><tr><td>Parañaque</td><td>BF Homes, Sucat, Better Living, Baclaran</td><td>28–35 km</td><td>₱290–₱360</td><td>75–110 mins</td></tr><tr><td>Muntinlupa</td><td>Alabang, Tunasan, Putatan, Ayala Alabang</td><td>32–40 km</td><td>₱320–₱400</td><td>80–120 mins</td></tr><tr><td>Las Piñas</td><td>Talon, Almanza, Zapote, Pamplona</td><td>30–38 km</td><td>₱300–₱380</td><td>80–120 mins</td></tr><tr><td>Pateros</td><td>Poblacion, Aguho</td><td>24–28 km</td><td>₱240–₱300</td><td>65–90 mins</td></tr></tbody></table></div>
     </details>
    </div>
   </div>
   <h2 style="font-size:23px">Frequently Asked Questions</h2>
-  <p class="helper">Tap a question to see the answer.</p>
-  <details class="policy-faq"><summary>Is my reservation confirmed immediately?</summary><p>No. Reservations are confirmed only after approval and payment verification.</p></details>
-  <details class="policy-faq"><summary>When will my security deposit be refunded?</summary><p>Once C-LHOUETTE receives the returned dress, our team will inspect its condition within 24 hours. Any applicable damage or late-return charges will be deducted from the ₱1,000 refundable security deposit. The remaining balance will be refunded after inspection.</p></details>
-  <details class="policy-faq"><summary>What happens if I damage the dress?</summary><p>Applicable fees depend on the type and severity of damage. Please see the detailed damage and penalty breakdown in the Dress Care &amp; Damages section above.</p></details>
-  <details class="policy-faq"><summary>How is my valid ID protected?</summary><p>IDs are collected privately and stored with restricted staff access. They are deleted within 7 days after rental completion and resolution of outstanding issues, unless longer retention is required by law.</p></details>
+  
+  <details class="policy-faq"><summary>Is my reservation confirmed immediately?</summary><p>No. Reservations are confirmed <strong>only after approval and payment verification.</strong></p></details>
+  <details class="policy-faq"><summary>When will my security deposit be refunded?</summary><p>Once C-LHOUETTE receives the returned dress, our team will inspect its condition <strong>within 24 hours.</strong> Any applicable <strong>damage or late-return charges will be deducted</strong> from the ₱1,000 refundable security deposit. The remaining balance will be <strong>refunded after inspection.</strong></p></details>
+  <details class="policy-faq"><summary>What happens if I damage the dress?</summary><p>Applicable fees depend on the <strong>type and severity of damage.</strong> Please see the detailed damage and penalty breakdown in the Dress Care &amp; Damages section above.</p></details>
+  <details class="policy-faq"><summary>How is my valid ID protected?</summary><p>IDs are collected privately and stored with <strong>restricted staff access.</strong> They are deleted <strong>within 7 days after rental completion and resolution of outstanding issues,</strong> unless longer retention is required by law.</p></details>
  </div>
 </section>
 <!-- END OF POLICY & FAQ SECTION -->
+  <div class="clh-guide-actions"><a class="clh-action primary" href="#start-here">Rent Here <span aria-hidden="true">→</span></a></div>
+</section>
+<section class="clh-page clh-content" id="clhStartPage" data-page="start-here" tabindex="-1" hidden>
+<nav class="clh-crumb" aria-label="Breadcrumb"><a href="#home">Home</a><span aria-hidden="true">/</span><span aria-current="page">Rent Here</span></nav>
 
 <main class="wrap"> 
   <section class="panel">
-    <p class="eyebrow">START HERE</p>
-    <h2>What are you dressing for?</h2>
-    <p class="helper">Choose an occasion first, then choose your size.</p>
+    
+    <div class="clh-catalog-switch" role="group" aria-label="Catalog browsing mode">
+      <button type="button" id="clhFindMode" aria-pressed="true" onclick="closeFullCatalog()">Find My Look</button>
+      <button type="button" id="clhBrowseMode" aria-pressed="false" onclick="openFullCatalog()">Browse All Dresses</button>
+    </div>
+    <div id="clhFilteredCatalog">
+    <h2>Find your look</h2>
+    <div class="clh-catalog-intro">
+      <p class="helper">Choose your occasion.</p>
+    </div>
     <div class="occasion-grid" id="occasionButtons"></div>
 
 <!-- SIZING METHOD SELECTOR -->
 <div id="fitMethodArea" style="display:none">
 
   <h2 style="font-size:23px">
-    How would you like to find your fit?
+    Find your fit
   </h2>
 
   <div class="fit-method-toggle">
@@ -561,37 +1259,35 @@ header.clh-site-header{position:sticky;top:0;display:grid;grid-template-columns:
       class="fit-method-btn"
       id="measurementsTab"
       onclick="switchFitMethod('fit')">
-      📏 Find My Fit
+      Find My Fit
     </button>
   </div>
 
 </div>
 
     <div id="sizeArea" style="display:none;margin-top:30px">
-      <p class="eyebrow">YOUR SIZE</p>
-      <h2 style="font-size:23px">What size do you need?</h2>
+      <h2 class="clh-subheading">Size</h2>
       <div class="size-row" id="sizeButtons"></div>
     </div>
 
 <!-- FIND MY FIT -->
 <div class="fit-finder" id="fitArea" style="display:none">
-  <p class="eyebrow">OPTIONAL</p>
-  <h2 style="font-size:23px"> Find My Best Fit</h2>
-  <p>Enter your measurements to find dresses that may fit you best.</p>
+  <h2 class="clh-subheading">Your measurements</h2>
+  <p>Enter your measurements in centimeters.</p>
 
   <div class="fit-inputs">
     <div>
-      <label>Bust (cm)</label>
+      <label for="fitBust">Bust (cm)</label>
       <input id="fitBust" type="number" placeholder="e.g. 88">
     </div>
 
     <div>
-      <label>Waist (cm)</label>
+      <label for="fitWaist">Waist (cm)</label>
       <input id="fitWaist" type="number" placeholder="e.g. 70">
     </div>
 
     <div>
-      <label>Hips (cm)</label>
+      <label for="fitHips">Hips (cm)</label>
       <input id="fitHips" type="number" placeholder="e.g. 96">
     </div>
   </div>
@@ -605,15 +1301,15 @@ header.clh-site-header{position:sticky;top:0;display:grid;grid-template-columns:
     <div id="filterArea" style="display:none">
       <div class="controls">
         <div class="field">
-          <label>Budget</label>
+          <label for="budget">Budget</label>
           <select id="budget"><option value="">Any budget</option></select>
         </div>
         <div class="field">
-          <label>Style</label>
+          <label for="style">Style</label>
           <select id="style"><option value="">Any style</option></select>
         </div>
          <div class="field">
-           <label>Dress Length</label>
+           <label for="dressLength">Dress Length</label>
            <select id="dressLength"><option value="">Any length</option><option value="Long">Long</option><option value="Knee Length">Knee Length</option><option value="Mini">Mini</option></select>
          </div>
         
@@ -621,63 +1317,68 @@ header.clh-site-header{position:sticky;top:0;display:grid;grid-template-columns:
       <section class="results">
         <div class="results-head">
           <div>
-            <p class="eyebrow">YOUR MATCHES</p>
-            <h2>Available dresses for you</h2>
+            <h2>Your matches</h2>
             <p class="helper" id="selectionText"></p>
           </div>
-          <button class="reset" onclick="resetFilters()">← Start over</button>
+          <button class="reset" onclick="resetFilters()">Reset filters</button>
         </div>
         <div class="grid" id="catalog"></div>
       </section>
      </div>
-     <div class="catalog-entry">
-       <h2>Want to see everything? ♡</h2>
-       <p class="helper">Browse our full collection without choosing an occasion or size first.</p>
-       <button type="button" onclick="openFullCatalog()">Browse All Dresses →</button>
-     </div>
+    </div>
      <section id="fullCatalogArea" class="browse-panel" hidden>
-       <p class="eyebrow">THE FULL COLLECTION</p>
-       <h2>Browse All Dresses</h2>
-       <p class="helper">Search by dress name, color, style, occasion, or length. Coming Soon pieces are included for browsing.</p>
+       <h2>The collection</h2>
+       
        <div class="catalog-tools">
-         <input id="catalogSearch" type="search" placeholder="Search for The Muse Dress, black, mini..." aria-label="Search all dresses" oninput="renderFullCatalog()">
-         <button type="button" onclick="closeFullCatalog()">Close catalog</button>
+         <input id="catalogSearch" type="search" placeholder="Search dresses, colors, styles..." aria-label="Search all dresses" oninput="renderFullCatalog()">
        </div>
        <p class="helper" id="fullCatalogCount"></p>
        <div class="grid" id="fullCatalogGrid"></div>
      </section>
    </section>
 
+</main>
+</section>
+<section class="clh-page clh-content" id="clhStylistPage" data-page="ai-stylist" tabindex="-1" hidden>
+<nav class="clh-crumb" aria-label="Breadcrumb"><a href="#home">Home</a><span aria-hidden="true">/</span><span aria-current="page">Lhou the Stylist!</span></nav>
    <section class="ai-section panel">
-    <p class="eyebrow">C-LHOUETTE STYLIST</p>
-    <h2>Not sure what would look good?</h2>
-    <p class="helper">Tell the stylist about your event, skin tone, style preference, size, or budget. It will recommend dresses from the current C-LHOUETTE collection.</p>
+    <h2>Lhou the Stylist!</h2>
+    <p class="helper clh-lhoue-subhead">Need help choosing the best fit for you?
+      <span class="clh-lhoue-spark" aria-hidden="true">
+        <span class="clh-spark-center">✦</span>
+        <span class="clh-spark-particle">✧</span>
+        <span class="clh-spark-particle">✦</span>
+        <span class="clh-spark-particle">✧</span>
+        <span class="clh-spark-particle">✦</span>
+        <span class="clh-spark-particle">✧</span>
+        <span class="clh-spark-particle">✦</span>
+      </span>
+    </p>
     <div class="ai-box">
       <div class="ai-chat">
         <div class="chat-log" id="chatLog">
-          <div class="msg bot">Hi! I'm the C-LHOUETTE Stylist. 💗 Tell me something like: “I have tan skin, I'm going to a wedding, size M, and I want something elegant under ₱900.”</div>
+          <div class="msg bot">Hi, I'm Lhou! What are you dressing for? Tell me your occasion, size, budget or style.</div>
+        </div>
+        <div class="clh-stylist-prompts" aria-label="Suggested questions">
+          <button type="button" data-stylist-prompt="Help me find an elegant graduation dress.">Graduation look</button>
+          <button type="button" data-stylist-prompt="What would you recommend for a wedding guest?">Wedding guest</button>
+          <button type="button" data-stylist-prompt="Help me find a minimalist dinner outfit.">Dinner outfit</button>
         </div>
         <div class="chat-input">
-          <input id="chatInput" placeholder="Ask about your look..." onkeydown="if(event.key==='Enter')askStylist()">
-          <button onclick="askStylist()">Ask</button>
+          <input id="chatInput" aria-label="Ask about your look" placeholder="Tell us about your look..." onkeydown="if(event.key==='Enter')askStylist()">
+          <button onclick="askStylist()">Send</button>
         </div>
       </div>
       <div class="ai-info">
-        <h3>How the stylist works</h3>
-        <p class="helper">The stylist uses the information you provide and matches it with the C-LHOUETTE collection. It can consider:</p>
-        <ul class="helper">
-          <li>Occasion</li>
-          <li>Size</li>
-          <li>Budget</li>
-          <li>Style preference</li>
-          <li>Skin-tone preference</li>
-          <li>Keywords such as elegant, trendy, romantic, classic, minimalist, satin, etc.</li>
-        </ul>
-        <div class="tip"><b>Tip:</b> Manage dresses, colors, and skin-tone tags in the MAIN C-LHOUETTE Google Sheets Manager.</div>
+        <h3>Find your perfect fit</h3>
+        <p class="helper">Share your occasion, size, budget, style or skin-tone preference for more relevant suggestions.</p>
+        <p class="helper">Check dress measurements and rental dates before reserving.</p>
+        <a class="clh-action" href="#start-here">Browse the collection <span aria-hidden="true">→</span></a>
       </div>
     </div>
   </section>
-</main>
+</section>
+</div>
 
 <div class="modal" id="modal">
   <div class="box">
@@ -694,29 +1395,29 @@ header.clh-site-header{position:sticky;top:0;display:grid;grid-template-columns:
 <form id="reservationForm" onsubmit="submitInquiry(event)">
 
   <div class="form-row">
-    <label>Name</label>
+    <label for="customerName">Name</label>
     <input id="customerName" required placeholder="Your name">
   </div>
 
   <div class="form-row">
-    <label>Email</label>
+    <label for="customerEmail">Email</label>
     <input id="customerEmail" required type="email" placeholder="you@email.com">
   </div>
 
   <div class="form-row">
-    <label>Rental start date</label>
+    <label for="formStartDate">Rental start date</label>
    <input id="formStartDate" required type="date"
   readonly style="pointer-events:none;background:#faf7f8;">
   </div>
 
   <div class="form-row">
-    <label>Rental end / return date</label>
+    <label for="formEndDate">Rental end / return date</label>
   <input id="formEndDate" required type="date"
   readonly style="pointer-events:none;background:#faf7f8;">
   </div>
 
   <div class="form-row">
-    <label for="deliveryArea">Nearest Delivery City / Area</label>
+    <label for="deliveryArea">Delivery area</label>
     <select id="deliveryArea" required onchange="calculateRental()" style="width:100%;padding:13px;border:1px solid #e5d8dc;border-radius:12px;background:#faf7f8;color:#292329;">
       <option value="">Select nearest delivery area</option>
       <option value="Caloocan">Caloocan</option>
@@ -739,7 +1440,7 @@ header.clh-site-header{position:sticky;top:0;display:grid;grid-template-columns:
     </select>
   </div>
   <div class="form-row">
-    <label for="deliveryLocation" style="font-weight:400;">Exact Delivery Location</label>
+    <label for="deliveryLocation" style="font-weight:400;">Delivery address</label>
     <textarea id="deliveryLocation" required
       placeholder="House/building, street, barangay, landmark and city"></textarea>
   </div>
@@ -747,12 +1448,12 @@ header.clh-site-header{position:sticky;top:0;display:grid;grid-template-columns:
   <div class="form-row" style="margin:12px 0;">
     <label for="sameReturnAsDelivery" style="display:flex;align-items:center;gap:9px;font-weight:400;cursor:pointer;">
       <input type="checkbox" id="sameReturnAsDelivery" style="width:auto;margin:0;flex-shrink:0;">
-      Same as delivery location (copy to return / pickup)
+      Same as delivery address
     </label>
   </div>
 
   <div class="form-row">
-    <label for="returnArea">Nearest Return / Pickup City / Area</label>
+    <label for="returnArea">Return / pickup area</label>
     <select id="returnArea" required onchange="calculateRental()" style="width:100%;padding:13px;border:1px solid #e5d8dc;border-radius:12px;background:#faf7f8;color:#292329;">
       <option value="">Select nearest return area</option>
       <option value="Caloocan">Caloocan</option>
@@ -775,7 +1476,7 @@ header.clh-site-header{position:sticky;top:0;display:grid;grid-template-columns:
     </select>
   </div>
   <div class="form-row">
-    <label for="returnLocation" style="font-weight:400;">Exact Return / Pickup Location</label>
+    <label for="returnLocation" style="font-weight:400;">Return / pickup address</label>
     <textarea id="returnLocation" required
       placeholder="House/building, street, barangay, landmark and city"></textarea>
   </div>
@@ -785,7 +1486,7 @@ header.clh-site-header{position:sticky;top:0;display:grid;grid-template-columns:
   </div>
 
   <div class="form-row">
-    <label>Message</label>
+    <label for="customerMessage">Message</label>
     <textarea id="customerMessage"
       placeholder="Questions or special requests"></textarea>
   </div>
@@ -1132,9 +1833,8 @@ function init(){
 function renderOccasions(){
  document.getElementById("occasionButtons").innerHTML=liveOccasions.map(o=>`
     <button class="occasion-btn" onclick="chooseOccasion('${o.name.replace(/'/g,"\\'")}',this)">
-      <div class="occasion-icon">${o.icon}</div>
-      <strong>${o.name}</strong>
-      <span>${o.desc}</span>
+      <strong>${escapeDressText(o.name)}</strong>
+      ${o.desc ? `<span>${escapeDressText(o.desc)}</span>` : ""}
     </button>`).join("");
 }
 function renderSizes(){
@@ -1231,7 +1931,7 @@ document.querySelectorAll(".size-btn").forEach(x =>
 if(!selectedOccasion){
   fitMatches = null;
   document.getElementById("filterArea").style.display = "none";
-  message.textContent = "Please choose an occasion first to find your matching dresses. ♡";
+  message.textContent = "Choose an occasion first.";
   return;
 }
 
@@ -1242,8 +1942,8 @@ if(!selectedOccasion){
 
   message.textContent = count
     ?
-    `${count} ${count === 1 ? "dress matches" : "dresses match"} your measurements! ♡ Explore your recommendations below. ✨ 3/3 = Best Fit (all three measurements align). 💕 2/3 = Potential Fit (two measurements align and may still work beautifully). Please review the dress measurements before reserving.`
-  : "No matches just yet! ♡ Try exploring another occasion, budget, or style to discover more options.";
+    `${count} ${count === 1 ? "dress matches" : "dresses match"} your measurements. 3/3 = best fit; 2/3 = potential fit. Review measurements before reserving.`
+  : "No matches. Try another occasion, budget or style.";
 
   document.getElementById("filterArea").scrollIntoView({
     behavior: "smooth",
@@ -1381,7 +2081,7 @@ if(fitMatches !== null) summary += " matching your measurements";
   if(length) summary+=`, ${length.toLowerCase()} length`;
   document.getElementById("selectionText").textContent=summary+".";
   cat.innerHTML=list.length ? list.map(d=>dressCardHTML(d, true)).join("") :
-    `<div class="empty">No dresses match all of your selected options.<br>Try changing your size, budget, style, or dress length.</div>`;
+    `<div class="empty">No matching dresses.<br>Try adjusting your filters.</div>`;
 }
 
 
@@ -1414,17 +2114,17 @@ function dressMeasurementsHTML(d){
 function dressCardHTML(d, showFit){
   const fitInfo=showFit && fitMatches!==null && fitMatches.get(d.name);
   const photo=d.image?`<img src="${escapeDressText(d.image)}" alt="${escapeDressText(d.name)}" loading="lazy">`:
-    `<div class="dress-shape"><div class="dress-top"></div><div class="dress-skirt"></div></div><div class="photo-label">Upload a product photo</div>`;
+    `<div class="dress-shape"><div class="dress-top"></div><div class="dress-skirt"></div></div><div class="photo-label">Photo unavailable</div>`;
   const canReserve=d.availability==="available";
   return `<article class="card">
-    <div class="photo"><span class="availability-badge ${canReserve?"available":"soon"}">${canReserve?"Available · Check dates":"Coming Soon"}</span>${photo}</div>
+    <div class="photo"><span class="availability-badge ${canReserve?"available":"soon"}">${canReserve?"Check dates":"Coming Soon"}</span>${photo}</div>
     <div class="info">
       <div class="name">${escapeDressText(d.name)}</div>
       <div class="meta">${escapeDressText(d.style)} • ${escapeDressText((d.occasion||[]).join(" / "))}<br>
         Color: ${escapeDressText(d.color||"Not specified")}<br>
-        Available in: ${escapeDressText((d.size||[]).join(", "))} • ${canReserve?"Available":"Coming soon"}
+        Sizes: ${escapeDressText((d.size||[]).join(", "))}
         ${normalizeDressLength(d.dressLength)?`<br>Length: ${escapeDressText(normalizeDressLength(d.dressLength))}`:""}
-        ${(dressMeasurementsHTML(d) || d.fitNotes)?`<div class="measurement-prompt"><strong>Measurements:</strong> Click Reserve / Inquire to see specific measurements.</div>`:""}
+        ${(dressMeasurementsHTML(d) || d.fitNotes)?`<div class="measurement-prompt">Measurements in rental details.</div>`:""}
       </div>
       ${fitInfo?`<div class="meta">Estimated fit: ${fitInfo.filter(m=>!selectedSize||m.size===selectedSize).map(m=>`${escapeDressText(m.size)} (${m.score}/3)`).join(", ")}<br>Fit estimates are not guaranteed.</div>`:""}
       <div class="price">₱${Number(d.budget).toLocaleString()} / 3-day package</div>
@@ -1432,20 +2132,22 @@ function dressCardHTML(d, showFit){
     </div>
   </article>`;
 }
-function openFullCatalog(){
-  const area=document.getElementById("fullCatalogArea");
-  area.hidden=false;
-  renderFullCatalog();
-  area.scrollIntoView({behavior:"smooth",block:"start"});
+function clhSetCatalogMode(browse){
+  document.getElementById("clhFilteredCatalog").hidden=browse;
+  document.getElementById("fullCatalogArea").hidden=!browse;
+  document.getElementById("clhFindMode").setAttribute("aria-pressed",String(!browse));
+  document.getElementById("clhBrowseMode").setAttribute("aria-pressed",String(browse));
+  if(browse) renderFullCatalog();
 }
-function closeFullCatalog(){document.getElementById("fullCatalogArea").hidden=true;}
+function openFullCatalog(){clhSetCatalogMode(true);}
+function closeFullCatalog(){clhSetCatalogMode(false);}
 function renderFullCatalog(){
   const area=document.getElementById("fullCatalogArea");
   if(!area || area.hidden) return;
   const query=document.getElementById("catalogSearch").value.trim().toLowerCase();
   const list=dresses.filter(d=>[d.name,d.color,d.style,d.dressLength,...(d.occasion||[]),...(d.keywords||[])].join(" ").toLowerCase().includes(query));
   document.getElementById("fullCatalogCount").textContent=`Showing ${list.length} of ${dresses.length} dresses`;
-  document.getElementById("fullCatalogGrid").innerHTML=list.length?list.map(d=>dressCardHTML(d,false)).join(""):`<div class="empty">No dresses found. Try a different search.</div>`;
+  document.getElementById("fullCatalogGrid").innerHTML=list.length?list.map(d=>dressCardHTML(d,false)).join(""):`<div class="empty">No results. Try another search.</div>`;
 }
 
 /* C-LHOUETTE VISUAL RENTAL CALENDAR */
@@ -1662,7 +2364,7 @@ function renderRentalCalendar() {
           calendarError ? "Calendar unavailable. Please try another month or reopen this dress." :
           calendarEnd ? `Selected: ${calendarStart} to ${calendarEnd}` :
           calendarStart ? `Start: ${calendarStart}. Choose your return date.` :
-          "Choose your rental start date, then your return date. ♡"}
+          "Choose your start and return dates."}
       </p>
     </div>`;
 }
@@ -1697,7 +2399,7 @@ async function selectCalendarDay(dateString) {
   const feedback = document.querySelector(".calendar-feedback");
 
   if (feedback) {
-    feedback.textContent = "Checking your 3-day rental period... ♡";
+    feedback.textContent = "Checking your rental dates…";
   }
 
   calendarLoading = true;
@@ -1727,7 +2429,7 @@ async function selectCalendarDay(dateString) {
     if (!data.availability.availableForRequestedDates) {
       alert(
         "Sorry, this 3-day period includes booked or blocked dates. " +
-        "Please choose another start date. ♡"
+        "Please choose another start date."
       );
       return;
     }
@@ -2125,7 +2827,7 @@ function recommend(text){
   }).sort((a,b)=>b.score-a.score);
 
   if(!scored.length){
-    return "I couldn't find an exact match in the current inventory. 💗 Try a different size, a higher budget, or tell me whether you'd prefer elegant, trendy, romantic, classic, or minimalist.";
+    return "No exact match in the collection. Try a different size, budget or style.";
   }
 
   const top=scored.slice(0,3);
@@ -2133,7 +2835,7 @@ function recommend(text){
   response+=top.map((d,i)=>`${i+1}. ${d.name} — ${d.style}, ${d.color || "color not specified"}, ₱${d.budget.toLocaleString()}/3-day package. ${d.availability==="available"?"Currently available.":"Coming soon."}`).join("\n");
   if(p.skin) response+=`\n\nFor ${p.skin} skin, I prioritized pieces tagged in our inventory as suitable for that tone.`;
   if(p.occasion) response+=`\nFor your ${p.occasion.toLowerCase()}, my strongest pick is ${top[0].name}.`;
-  response+="\n\nIf you want, tell me more about the vibe you want and I'll narrow it down further. ✨";
+  response+="\n\nTell me more about your preferred style to narrow the results.";
   return response;
 }
 function askStylist(){
@@ -2210,20 +2912,33 @@ async function loadClhAnnouncement(){
     if(!response.ok) throw new Error('Announcement HTTP '+response.status);
     const payload=await response.json();
     if(requestId!==clhAnnouncementRequestId) return;
-    if(payload.success!==true || !payload.announcement) {
-      throw new Error('Backend announcement response: '+JSON.stringify(payload));
+    const normalizeKey=value=>String(value||'').toLowerCase().replace(/[^a-z0-9]/g,'');
+    const field=(row,...keys)=>{
+      if(!row || typeof row!=='object') return undefined;
+      const wanted=new Set(keys.map(normalizeKey));
+      const found=Object.keys(row).find(key=>wanted.has(normalizeKey(key)));
+      return found===undefined?undefined:row[found];
+    };
+    const isEnabled=value=>value===true || value===1 ||
+      ['true','1','yes','on','enabled','active','show','checked'].includes(String(value??'').trim().toLowerCase());
+    if(field(payload,'success')!==undefined && !isEnabled(field(payload,'success'))) {
+      throw new Error('Backend announcement response unsuccessful');
     }
-    const item=payload.announcement;
-    const message=String(item.message||'').trim();
-    const enabled=item.enabled===true || String(item.enabled).toLowerCase()==='true';
-    if(!enabled || !message){
+    const existingRow=field(payload,'announcement') ?? field(payload,'announcements');
+    const rows=Array.isArray(existingRow)?existingRow:[existingRow];
+    const item=rows.find(row=>isEnabled(field(row,'enabled','isEnabled','active','isActive','show','status')) &&
+      String(field(row,'message','announcementMessage','announcement','text')??'').trim());
+    if(!item){
       label.textContent='';
       bar.classList.remove('is-active');
       return;
     }
+    const message=String(field(item,'message','announcementMessage','announcement','text')??'').trim();
     const validHex=value=>/^#[0-9a-fA-F]{6}$/.test(String(value||''));
-    bar.style.backgroundColor=validHex(item.backgroundColor)?item.backgroundColor:'#ead9d7';
-    bar.style.color=validHex(item.textColor)?item.textColor:'#653a4b';
+    const bg=field(item,'backgroundColor','background','bgColor');
+    const fg=field(item,'textColor','fontColor','color');
+    bar.style.backgroundColor=validHex(bg)?bg:'#ead9d7';
+    bar.style.color=validHex(fg)?fg:'#653a4b';
     label.textContent=message.slice(0,500);
     bar.classList.add('is-active');
   }catch(error){
@@ -2300,5 +3015,91 @@ setInterval(()=>{
 })();
 </script>
 
+
+<script>
+/* Page router — a real page view per destination, no anchor scrolling.
+   Keeps the existing catalog, chatbot and form in the DOM so switching pages
+   preserves state. Hash URLs work on GitHub Pages without extra HTML files. */
+(function(){
+ const toggle=document.getElementById('clhMenuToggle');
+ const peek=document.getElementById('clhMenuPeek');
+ const drawer=document.getElementById('clhMenuDrawer');
+ const shade=document.getElementById('clhMenuShade');
+ const close=document.getElementById('clhMenuClose');
+ const pages=[...document.querySelectorAll('[data-page]')];
+ const outside=[document.querySelector('header.clh-site-header'),document.getElementById('clhPages'),document.querySelector('footer'),document.getElementById('clhAnnouncement')];
+ const names={'home':'Occasion Wear Rental','how-it-works':'How It Works','policies':'Please Read Carefully','start-here':'Rent Here','ai-stylist':'Lhou the Stylist!'};
+ let opened=false,hoverTimer=null,previousOverflow='',lastRoute=null;
+ function openMenu(){
+   if(opened||document.getElementById('modal').classList.contains('open'))return;
+   opened=true;previousOverflow=document.body.style.overflow;document.body.style.overflow='hidden';
+   drawer.inert=false;drawer.classList.add('is-open');shade.classList.add('is-open');toggle.setAttribute('aria-expanded','true');peek.setAttribute('aria-expanded','true');peek.hidden=true;
+   close.focus({preventScroll:true});
+   outside.forEach(node=>{if(node)node.inert=true;});
+ }
+ function closeMenu(restoreFocus=true){
+   clearTimeout(hoverTimer);if(!opened)return;
+   opened=false;outside.forEach(node=>{if(node)node.inert=false;});
+   drawer.classList.remove('is-open');shade.classList.remove('is-open');drawer.inert=true;
+   document.body.style.overflow=previousOverflow;toggle.setAttribute('aria-expanded','false');peek.setAttribute('aria-expanded','false');peek.hidden=false;
+   if(restoreFocus)toggle.focus({preventScroll:true});
+ }
+ function renderPage(focusPage=false){
+   const hash=location.hash.slice(1);
+   const route=Object.prototype.hasOwnProperty.call(names,hash)?hash:'home';
+   closeMenu(false);
+   pages.forEach(page=>{page.hidden=page.dataset.page!==route;});
+   drawer.querySelectorAll('a[href^="#"]').forEach(link=>{
+     if(link.getAttribute('href')==='#'+route)link.setAttribute('aria-current','page');else link.removeAttribute('aria-current');
+   });
+   document.title='C-LHOUETTE | '+names[route];
+   if(lastRoute!==route||focusPage){
+     window.scrollTo({top:0,left:0,behavior:'instant'});
+     if(focusPage)pages.find(page=>page.dataset.page===route).focus({preventScroll:true});
+   }
+   lastRoute=route;
+ }
+ toggle.addEventListener('click',openMenu);
+ peek.addEventListener('click',openMenu);
+ toggle.addEventListener('pointerenter',e=>{
+   if(e.pointerType==='mouse'&&matchMedia('(hover:hover) and (pointer:fine)').matches)hoverTimer=setTimeout(openMenu,650);
+ });
+ toggle.addEventListener('pointerleave',()=>clearTimeout(hoverTimer));
+ close.addEventListener('click',()=>closeMenu());shade.addEventListener('click',()=>closeMenu());
+ document.addEventListener('click',e=>{
+   const link=e.target.closest('a[href^="#"]');
+   if(!link||e.defaultPrevented||e.button!==0||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
+   const route=link.getAttribute('href').slice(1);
+   if(!Object.prototype.hasOwnProperty.call(names,route))return;
+   e.preventDefault();
+   if(location.hash!=='#'+route)history.pushState(null,'','#'+route);
+   renderPage(true);
+ });
+ window.addEventListener('popstate',()=>renderPage(true));
+ window.addEventListener('hashchange',()=>renderPage(true));
+ document.addEventListener('keydown',e=>{
+   if(!opened)return;
+   if(e.key==='Escape'){e.preventDefault();closeMenu();}
+   if(e.key==='Tab'){
+     const items=[...drawer.querySelectorAll('button,a[href]')],first=items[0],last=items[items.length-1];
+     if(e.shiftKey&&(document.activeElement===first||!drawer.contains(document.activeElement))){e.preventDefault();last.focus();}
+     else if(!e.shiftKey&&(document.activeElement===last||!drawer.contains(document.activeElement))){e.preventDefault();first.focus();}
+   }
+ });
+ renderPage();
+})();
+</script>
+
+<script>
+(function(){
+  const input=document.getElementById('chatInput');
+  document.querySelectorAll('[data-stylist-prompt]').forEach(button=>{
+    button.addEventListener('click',()=>{
+      input.value=button.dataset.stylistPrompt;
+      input.focus({preventScroll:true});
+    });
+  });
+})();
+</script>
 </body>
 </html>
